@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fadhilah's Profile</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+
+<body class="bg-white text-slate-900 h-screen overflow-hidden font-sans">
+
+    <div class="flex h-full">
+        
+        <aside class="w-80 h-full bg-white border-r border-slate-100 p-8 flex flex-col shrink-0 z-20">
+            <div class="mb-10">
+                <div class="w-12 h-12 bg-slate-900 rounded-xl flex items-center justify-center text-white font-bold text-">
+                    FMGP
+                </div>
+                <h1 class="mt-4 font-extrabold text-xl tracking-tight leading-tight">Fadhilah Muhammad <br> Gibran Putra</h1>
+                <p class="text-blue-600 text-[10px] font-bold uppercase tracking-[0.2em] mt-1">Student</p>
+            </div>
+
+            <nav class="flex-1 space-y-1">
+                <a href="#home" class="flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-slate-50 transition-all text-slate-500 hover:text-slate-900">Beranda</a>
+                <a href="#about" class="flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-slate-50 transition-all text-slate-500 hover:text-slate-900">Tentang Saya</a>
+                <a href="#pengalaman" class="flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-slate-50 transition-all text-slate-500 hover:text-slate-900">Pengalaman</a>
+                <a href="#pendidikan" class="flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-slate-50 transition-all text-slate-500 hover:text-slate-900">Pendidikan</a>
+                <a href="#keahlian" class="flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-slate-50 transition-all text-slate-500 hover:text-slate-900">Keahlian</a>
+            </nav>
+
+            <div class="pt-6 border-t border-slate-50 space-y-1 text-[11px] text-slate-400">
+                <p> D: Bandung, ID</p>
+                <p> E: fadhilahgibran@gmail.com</p>
+            </div>
+        </aside>
+
+        <main class="flex-1 h-full overflow-y-auto no-scrollbar scroll-smooth">
+            
+            <section id="home" class="h-screen flex flex-col justify-center px-20">
+                <h2 class="text-xs font-black text-blue-600 uppercase tracking-[0.4em] mb-4 font-sans">Introduction</h2>
+                <h3 class="text-7xl font-extrabold tracking-tighter leading-none">Welcome to <br><span class="text-slate-400">my profile.</span></h3>
+                <p class="mt-6 text-slate-500 max-w-lg">Selamat Datang di Profil Saya!.</p>
+            </section>
+
+            <section id="about" class="h-screen flex flex-col justify-center px-20 bg-slate-50">
+                <h2 class="text-xs font-black text-slate-500 uppercase tracking-[0.4em] mb-10">01 / Tentang Saya</h2>
+                <p class="text-4xl font-medium leading-tight max-w-4xl text-slate-800">
+                    Saya merupakan mahasiswa semester 6 Fakultas Ilmu Sosial dan Ilmu Politik Universitas Katolik Parahyangan yang memiliki minat besar terhadap bidang marketing dan administrasi. Saat ini, saya sedang menjalani magang MBKM MKIBG.
+                </p>
+            </section>
+
+            <section id="pengalaman" class="h-screen flex flex-col justify-center px-20 bg-white">
+    <h2 class="text-xs font-black text-slate-500 uppercase tracking-[0.4em] mb-10 bold">02 / Pengalaman</h2>
+    
+    <div class="max-w-5xl grid grid-cols-1 md:grid-cols-2 gap-16">
+        
+        <div class="space-y-4">
+            <div>
+                <h4 class="text-3xl font-extrabold text-slate-900 tracking-tight">Staff Logistik</h4>
+                <p class="text-blue-600 font-bold text-sm italic uppercase mt-1">SIAP 2024</p>
+                <p class="text-slate-400 text-[10px] font-bold uppercase mt-1 tracking-wider">Juli 2024 - Agustus 2024</p>
+            </div>
+            <ul class="space-y-3 text-slate-600 text-sm leading-relaxed">
+                <li class="flex items-start gap-2">
+                    <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-slate-900 shrink-0"></span>
+                    Menyediakan seluruh kebutuhan akomodasi perlengkapan selama kegiatan.
+                </li>
+                <li class="flex items-start gap-2">
+                    <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-slate-900 shrink-0"></span>
+                    Memastikan distribusi konsumsi selama kegiatan berlangsung.
+                </li>
+            </ul>
+        </div>
+
+        <div class="space-y-4">
+            <div>
+                <h4 class="text-3xl font-extrabold text-slate-900 tracking-tight">Staff Pengawas</h4>
+                <p class="text-blue-600 font-bold text-sm italic uppercase mt-1">Bawaslu PUPM UNPAR</p>
+                <p class="text-slate-400 text-[10px] font-bold uppercase mt-1 tracking-wider">September 2024 - Desember 2024</p>
+            </div>
+            <ul class="space-y-3 text-slate-600 text-sm leading-relaxed">
+                <li class="flex items-start gap-2">
+                    <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-slate-900 shrink-0"></span>
+                    Melakukan pengawasan selama PUPM UNPAR 2024 berlangsung.
+                </li>
+                <li class="flex items-start gap-2">
+                    <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-slate-900 shrink-0"></span>
+                    Membuat Berita Acara Pengawasan.
+                </li>
+                <li class="flex items-start gap-2">
+                    <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-slate-900 shrink-0"></span>
+                    Menindak setiap pelanggaran dalam PUPM UNPAR.
+                </li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+            <section id="pendidikan" class="h-screen flex flex-col justify-center px-20 bg-slate-900 text-white">
+                <h2 class="text-xs font-black text-slate-500 uppercase tracking-[0.4em] mb-10">03 / Pendidikan</h2>
+                <h4 class="text-5xl font-black text-blue-500 mb-2">Universitas Katolik Parahyangan</h4>
+                <p class="text-2xl font-bold">Administrasi Bisnis</p>
+                <p class="text-slate-400 mt-4 uppercase tracking-widest text-sm font-semibold">Angkatan 2023 — Semester 6</p>
+            </section>
+
+            <section id="keahlian" class="h-screen flex flex-col justify-center px-20 bg-white">
+                <h2 class="text-xs font-black text-slate-500 uppercase tracking-[0.4em] mb-10">04 / Keahlian</h2>
+                <div class="flex flex-wrap gap-4">
+                    <span class="px-8 py-4 bg-slate-100 rounded-2xl font-bold text-xl hover:bg-blue-600 hover:text-white transition cursor-default">Microsoft Office</span>
+                    <span class="px-8 py-4 bg-slate-100 rounded-2xl font-bold text-xl hover:bg-blue-600 hover:text-white transition cursor-default">Capcut and VN</span>
+                    <span class="px-8 py-4 bg-slate-100 rounded-2xl font-bold text-xl hover:bg-blue-600 hover:text-white transition cursor-default">Canva</span>
+                </div>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>
